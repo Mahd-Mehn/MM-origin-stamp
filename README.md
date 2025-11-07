@@ -47,7 +47,7 @@ npm run preview
 
 ## 🎭 Visual Metaphor
 
-Unlike igloo.inc's ice blocks, we use:
+We use:
 - **Verification Blocks** - Glass-like cubes with transmission material
 - **Stamp Object** - Central 3D stamp that "authenticates" data
 - **Connection Lines** - Visual links between verification nodes
@@ -109,9 +109,7 @@ Edit the following files to customize:
 - `src/components/Scene.jsx` - 3D scene configuration
 - `src/components/VerificationBlocks.jsx` - Block count and layout
 
-## 🎓 Inspired By
 
-This project is inspired by [igloo.inc](https://igloo.inc) and their groundbreaking use of WebGL for immersive web experiences. We've adapted their technical approach for the data authenticity/verification domain.
 
 ## 📄 License
 
